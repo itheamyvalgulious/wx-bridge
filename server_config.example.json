@@ -1,0 +1,45 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8443,
+    "trust_proxy": false,
+    "request_timeout_seconds": 30,
+    "max_body_bytes": 65536,
+    "log_file": "https_server.log"
+  },
+  "tls": {
+    "enabled": true,
+    "cert_file": "certs/server.crt",
+    "key_file": "certs/server.key",
+    "auto_generate": true,
+    "extra_sans": []
+  },
+  "auth": {
+    "username": "admin",
+    "password_hash": "",
+    "jwt_secret": "",
+    "jwt_ttl_seconds": 86400,
+    "token_version": 1,
+    "login_max_attempts": 5,
+    "login_window_seconds": 300,
+    "login_lockout_seconds": 900,
+    "api_rate_limit_per_min": 240,
+    "api_keys": []
+  },
+  "wechat": {
+    "data_dir": "",
+    "account": "",
+    "keys_file": "all_keys.json",
+    "auto_extract_keys": true,
+    "key_refresh_cooldown_seconds": 60,
+    "image_aes_key": "",
+    "image_xor_key": ""
+  },
+  "archive": {
+    "dir": "archive",
+    "auto_sync": true,
+    "sync_interval_seconds": 30,
+    "archive_media_on_access": true,
+    "archive_media_background": false
+  }
+}

@@ -1,0 +1,43 @@
+# Runtime configuration & secrets
+server_config.json
+server_config.json.tmp
+all_keys.json
+rules.json
+config_dump.json
+*.key
+*.crt
+*.pem
+*.wxbak
+
+# Local WeChat data, archive & backups
+archive/
+certs/
+keys_backup/
+state/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
